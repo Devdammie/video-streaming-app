@@ -23,10 +23,10 @@ export default function ProfileHeader() {
       </p>
 
       <div className="mt-4 flex gap-3">
-        <button className="flex-1 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white">
+        <button className="flex-1 rounded-lg bg-[blue] px-4 py-2 text-sm font-bold text-white cursor-pointer ">
           Edit Profile
         </button>
-        <button className="flex-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 px-4 py-2 text-sm font-bold text-zinc-900 dark:text-white">
+        <button className="flex-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 px-4 py-2 text-sm font-bold text-zinc-900 dark:text-white cursor-pointer ">
           Share Profile
         </button>
       </div>

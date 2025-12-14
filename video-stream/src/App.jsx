@@ -4,14 +4,16 @@ import Login from "./pages/Login";
 import Home from "./pages/Home";
 import ProtectedRoute from "./components/ProtectedRoute";
 import Profile from "./pages/Profile";
+import VideoUpload from "./pages/VideoUpload";
 function App() {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-[#101022]">
       <Routes>
         <Route path="/signup" element={<Signup />} />
         <Route path="/login" element={<Login />} />
         <Route path="/profile" element={<Profile />} />
-        <Route
+        <Route path="/upload" element={<VideoUpload />} />
+        <Route 
           path="/"
           element={
             <ProtectedRoute>
